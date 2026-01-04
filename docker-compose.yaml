@@ -1,0 +1,17 @@
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: mohammademani/tap30-ride-demand-mlops:latest
+    container_name: tap30_api
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./logs:/app/logs
+      - ./artifacts:/app/artifacts
+    environment:
+      - WEB_HOST=0.0.0.0
+      - WEB_PORT=8080
+    restart: always

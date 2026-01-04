@@ -1,0 +1,18 @@
+# Core Data Science
+pandas==2.2.3
+matplotlib==3.10.1
+scikit-learn==1.6.1
+
+# Experiment Tracking & ML Lifecycle
+mlflow==2.21.3
+joblib==1.4.2
+
+# Configuration & Validation
+pyyaml==6.0.2
+pydantic==2.10.6
+
+# API & Web Server
+fastapi[standard]==0.115.12
+
+# Storage & Cloud (S3)
+boto3==1.36.26

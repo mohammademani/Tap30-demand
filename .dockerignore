@@ -1,0 +1,11 @@
+.venv/
+logs/
+*.log
+__pycache__/
+artifacts/
+*.egg-info/
+mlruns/
+.git
+.github/
+.ipynb_checkpoints/
+.DS_Store
